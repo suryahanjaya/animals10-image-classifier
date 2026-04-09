@@ -1,0 +1,6 @@
+butterfly
+cat
+chicken
+cow
+dog
+elephant
